@@ -36,6 +36,87 @@ footer{text-align:center;padding:25px;color:#8d9ab0}
 </style>
 </head>
 <body>
+<header>
+<div class="logo">💎 DIAMOND<span>X</span></div>
+<div>PREMIUM STORE</div>
+</header>
+
+<div class="container">
+
+<div id="auth">
+<div class="hero">
+<h1>WELCOME TO DIAMONDX</h1>
+<p>Your Diamond Top-Up Demo Store</p>
+</div>
+<div class="card">
+<h2>Account Login</h2>
+<input id="email" type="email" placeholder="Enter Your Email">
+<input  type="show" name="Password"val catch  value=password val catch 
+<button class="full" onclick="signup()">CREATE ACCOUNT</button>
+<button class="full" onclick="login()">LOGIN</button>
+<p class="notice">Demo account only. Use a demo password, not your email account password.</p>
+</div>
+</div>
+
+<div id="app" class="hidden">
+
+<div class="hero">
+<h1>DIAMOND TOP-UP STORE</h1>
+<p>Choose your package and create your demo order.</p>
+</div>
+
+<div class="nav">
+<button onclick="page('store')">STORE</button>
+<button onclick="page('orders')">MY ORDERS</button>
+<button onclick="page('account')">ACCOUNT</button>
+<button onclick="logout()">LOGOUT</button>
+</div>
+
+<section id="store" class="page">
+
+<div class="card">
+<h2>💎 Diamond Packages</h2>
+<div class="grid" id="packages"></div>
+</div>
+
+<div class="card">
+<h2>🎮 Player Details</h2>
+<input id="uid" placeholder="Enter Free Fire Player UID">
+<input id="nickname" placeholder="Player Nickname (Optional)">
+</div>
+
+<div class="card">
+<h2>💳 Payment Method</h2>
+<select id="payment">
+<option value="">Choose Payment Method</option>
+<option>EasyPaisa - Demo</option>
+<option>JazzCash - Demo</option>
+<option>Bank Transfer - Demo</option>
+</select>
+<p class="notice">Demo checkout only. No real payment is collected.</p>
+<button class="full" onclick="order()">CONTINUE TO ORDER</button>
+</div>
+</section>
+
+<section id="orders" class="page hidden">
+<div class="card">
+<h2>📦 My Orders</h2>
+<div id="orderList"></div>
+</div>
+</section>
+
+<section id="account" class="page hidden">
+<div class="card">
+<h2>👤 My Account</h2>
+<p id="userEmail"></p>
+<p>Account: Demo User</p>
+<p>Store: DiamondX</p>
+<button class="full" onclick="logout()">LOGOUT</button>
+</div>
+</section>
+
+</div>
+</div>
 
 
 <div class="container">
